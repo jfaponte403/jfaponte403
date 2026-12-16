@@ -12,7 +12,7 @@
 
 ## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width=50px></picture> About Me
 
-Backend developer based in Bogotá, Colombia with **3+ years of experience** building production systems in **Python (FastAPI) on AWS**. I specialize in serverless and event-driven architectures, API design, data modeling, and secure authentication, with infrastructure managed as code through Terraform.
+Backend developer based in Bogotá, Colombia with **5+ years of experience** building production systems in **Python (FastAPI) on AWS**. I specialize in serverless and event-driven architectures, API design, data modeling, and secure authentication, with infrastructure managed as code through Terraform.
 
 - 💼 **Full-Stack Developer (Backend-focused)** at Llyner S.A.S
 - ☁️ Serverless & event-driven backends: **Lambda, API Gateway, SQS, DynamoDB**
